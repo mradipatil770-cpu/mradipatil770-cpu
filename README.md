@@ -1,18 +1,10 @@
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071952,50:088395,100:37B7C3&height=190&section=header&text=ADITYA%20UTTAM%20PATIL&fontSize=36&fontColor=ffffff&fontAlignY=38" width="100%" />
 
-\<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=37B7C3&center=true&vCenter=true&width=600&lines=Building+Scalable+Backend+Systems;Developing+Full-Stack+Applications;Exploring+Application+Security" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071952,50:088395,100:37B7C3&height=190&section=header&text=ADITYA%20UTTAM%20PATIL&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Backend%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:071952,50:088395,100:37B7C3\&height=190\&section=header\&text=ADITYA%20UTTAM%20PATIL\&fontSize=36\&fontColor=ffffff\&fontAlignY=38\&desc=Computer%20Science%20Student%20%7C%20Backend%20%26%20Full-Stack%20Developer\&descAlignY=60\&descSize=15)" width="100%" />
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=37B7C3&center=true&vCenter=true&width=600&lines=Building+Scalable+Backend+Systems;Developing+Full-Stack+Applications;Exploring+Application+Security;Turning+Ideas+Into+Working+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=37B7C3\&center=true\&vCenter=true\&width=600\&lines=Building+Scalable+Backend+Systems;Developing+Full-Stack+Applications;Exploring+Application+Security;Turning+Ideas+Into+Working+Products)" alt="Typing SVG" />
-
-
-\
-
-
-
-
-\</div>
+</div>
 
 ---
 
@@ -34,25 +26,25 @@ I enjoy solving practical problems through software, exploring application secur
 
 ## ⚡ Tech Stack & Tools
 
-\<div align="center">
+<div align="center">
 
 ### Languages
 
-\<img src="[https://skillicons.dev/icons?i=c,cpp,python,js,ts](https://skillicons.dev/icons?i=c,cpp,python,js,ts)" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts" />
 
 ### Backend & APIs
 
-\<img src="[https://skillicons.dev/icons?i=fastapi,postgres,supabase](https://skillicons.dev/icons?i=fastapi,postgres,supabase)" />
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase" />
 
 ### Frontend
 
-\<img src="[https://skillicons.dev/icons?i=react,html,css](https://skillicons.dev/icons?i=react,html,css)" />
+<img src="https://skillicons.dev/icons?i=react,html,css" />
 
 ### Tools & Platforms
 
-\<img src="[https://skillicons.dev/icons?i=git,github,linux,vercel](https://skillicons.dev/icons?i=git,github,linux,vercel)" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,vercel" />
 
-\</div>
+</div>
 
 ---
 
@@ -137,38 +129,37 @@ Promote Google AI tools and support student engagement through technology-focuse
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mradipatil770-cpu&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=mradipatil770-cpu\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+<img src="https://github-readme-stats.vercel.app/api?username=mradipatil770-cpu&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mradipatil770-cpu&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mradipatil770-cpu\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mradipatil770-cpu&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=mradipatil770-cpu&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mradipatil770-cpu\&theme=tokyonight\&hide_border=true)" />
+<img src="https://streak-stats.demolab.com?user=mradipatil770-cpu&theme=tokyonight&hide_border=true" width="70%" />
 
-\</div>
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=mradipatil770-cpu&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=mradipatil770-cpu\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mradipatil770-cpu&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
-\</div>
-
+</div>
 ---
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://www.linkedin.com/in/aditya-patil-541217383/](https://www.linkedin.com/in/aditya-patil-541217383/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="[https://github.com/mradipatil770-cpu](https://github.com/mradipatil770-cpu)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="mailto\:aditya3779\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail)" /> \</a>
+<a href="[https://www.linkedin.com/in/aditya-patil-541217383/](https://www.linkedin.com/in/aditya-patil-541217383/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="[https://github.com/mradipatil770-cpu](https://github.com/mradipatil770-cpu)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="mailto\:aditya3779\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail)" /> \</a>
 
-\<br/>\<br/>
+<br/>\<br/>
 
 ### 💡 Always Learning. Always Building.
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:37B7C3,50:088395,100:071952&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:37B7C3,50:088395,100:071952\&height=100\&section=footer)" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:37B7C3,50:088395,100:071952&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:37B7C3,50:088395,100:071952\&height=100\&section=footer)" width="100%" />
 
-\</div>
+</div>
